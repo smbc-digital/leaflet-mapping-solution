@@ -3,28 +3,23 @@ import {grittingroutesPopup,gritboxesPopup} from './Popups'
 import {grittingroutesStyle,gritboxesStyle} from './Styles'
 
 const Configuration = {
-    Map: {
-
-    },
-
-    Tiles: {
-        Token: '3G26OzBg7XRROryDwG1o1CZRmIx66ulo'
-    }, 
-
-    DynamicData: 
+    Map: {},
+    Tiles: {Token: '3G26OzBg7XRROryDwG1o1CZRmIx66ulo'},
+    LayerControlOptions: { keyGraphic: true, groupCheckboxes: true },
+    DynamicData:
     [
         {
             key: 'Gritting Routes',
             url: 'wms',
             layerOptions: {
                 layers: 'highway_assets:gritting_routes',
-                minZoom: 10,
+                key: {align: 'below'},
                 popup: {
                     icon: 'fa fa-road',
                     body: {
                         'Route Type': 'classification',
-                        'Route No': 'route',
-                        'Route Description': 'name',
+                        'Route Number': 'route',
+                        'Street': 'name',
                     }
                   },
             },
@@ -36,7 +31,7 @@ const Configuration = {
             url: 'wms',
             layerOptions: {
                 layers: 'highway_assets:grit_boxes',
-                minZoom: 2,
+                key: {align: 'below'},
                 popup: {
                     icon: 'fa fa-snowflake',
                     body: {
