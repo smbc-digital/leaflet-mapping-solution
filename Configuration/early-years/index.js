@@ -20,7 +20,14 @@ const Configuration = {
                     icon: 'fa fa-heartbeat',
                     body: {
                       'HVA': 'name',
-                      'Age 0-4 population': 'population_age0-4'
+                      'Age 0-4 population': 'population_age0-4',
+                      'Registered places':'registered_places',
+                      'Occupancy':'occupancy',
+                      'Council run nursery':'nurseries',
+                      'Childminder':'childminders',
+                      'Day nursey':'day_nursery',
+                      'Pre-school':'pre-school',
+                      'Independent school nursey':'independent'
                     }
                   }
             },
