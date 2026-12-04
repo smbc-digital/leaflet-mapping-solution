@@ -10,6 +10,7 @@ const Configuration = {
     [
         {
             key: 'Council Owned Land',
+            group: 'Land Ownership',
             url: 'wms',
             visibleByDefault: false,
             layerOptions: {
@@ -25,6 +26,40 @@ const Configuration = {
                   },
             },
         },
+        {
+            key: 'Live Leases',
+            group: 'Land Ownership',
+            url: 'wms',
+            visibleByDefault: false,
+            layerOptions: {
+                layers: 'land_ownership:leases',
+                popup: {
+                    icon: 'fa fa-file-text',
+                    body: {
+                      'Lease ID': 'description',
+                      'Lease Type': 'leasetype',
+                      'Property Leased': 'propertyleased',
+                      'Property Type': 'propertytype',
+                    }
+                  },
+            },
+        },
+        {
+            key: 'Buildings on Council Land',
+            group: 'Land Ownership',
+            url: 'wms',
+            visibleByDefault: false,
+            layerOptions: {
+                layers: 'land_ownership:buildings_on_smbc_land',
+                popup: {
+                    icon: 'fa fa-home',
+                    body: {
+                      'Address': 'address',
+                    }
+                  },
+            },
+        },
+
 
         {
             key: 'FM Buildings',
@@ -43,40 +78,7 @@ const Configuration = {
                   },
             },
         },
-        
-        {
-            key: 'Buildings on Council Land',
-            url: 'wms',
-            visibleByDefault: false,
-            layerOptions: {
-                layers: 'land_ownership:buildings_on_smbc_land',
-                popup: {
-                    icon: 'fa fa-home',
-                    body: {
-                      'Address': 'address',
-                    }
-                  },
-            },
-        },
-
-        {
-            key: 'Live Leases',
-            url: 'wms',
-            visibleByDefault: true,
-            layerOptions: {
-                layers: 'land_ownership:leases',
-                popup: {
-                    icon: 'fa fa-file-text',
-                    body: {
-                      'Lease ID': 'description',
-                      'Lease Type': 'leasetype',
-                      'Property Leased': 'propertyleased',
-                      'Property Type': 'propertytype',
-                    }
-                  },
-            },
-        },
-
+    
     ]
 }
 
