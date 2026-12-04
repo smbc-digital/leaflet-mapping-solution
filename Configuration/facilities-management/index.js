@@ -59,23 +59,23 @@ const Configuration = {
             },
         },
 
-        // {
-        //     key: 'Live Leases',
-        //     url: 'wms',
-        //     visibleByDefault: true,
-        //     layerOptions: {
-        //         layers: 'land_ownership:leases',
-        //         popup: {
-        //             icon: 'fa fa-file-text',
-        //             body: {
-        //               'Lease ID': 'description',
-        //               'Lease Type': 'leasetype',
-        //               'Property Leased': 'propertyleased',
-        //               'Property Type': 'propertytype',
-        //             }
-        //           },
-        //     },
-        // },
+        {
+            key: 'Live Leases',
+            url: 'wms',
+            visibleByDefault: true,
+            layerOptions: {
+                layers: 'land_ownership:leases',
+                popup: {
+                    icon: 'fa fa-file-text',
+                    body: {
+                      'Lease ID': 'description',
+                      'Lease Type': 'leasetype',
+                      'Property Leased': 'propertyleased',
+                      'Property Type': 'propertytype',
+                    }
+                  },
+            },
+        },
 
     ]
 }
