@@ -2,7 +2,7 @@ const HtmlWebpackPlugin = require('html-webpack-plugin')
 const path = require('path')
 const { DefinePlugin } = require('webpack')
 
-const solution = 'facilities-management'
+const solution = 'heat-network'
 
 module.exports = (env, argv, t) => (
     {
