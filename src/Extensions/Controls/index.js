@@ -402,6 +402,9 @@ Leaflet.Control.GroupedLayers = Leaflet.Control.extend({
     }
     return -1
   }
+
+  
+
 })
 
 var groupedLayers = function (baseLayers, groupedOverlays, options) {
