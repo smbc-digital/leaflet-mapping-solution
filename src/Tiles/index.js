@@ -27,6 +27,16 @@ const streetLayer = Leaflet.mapboxGL({
   transformRequest: url => transformRequest(url)
 })
 
+const aerial = Leaflet.tileLayer(
+  'http://scninthub-prd1.stockport.gov.uk/shedservice/api/v1/Leaflet/aerial/{z}/{y}/{x}',
+  {
+    minZoom: 0,
+    maxZoom: 20,
+    tileSize: 256,
+    attribution: 'Aerial photography © Getmapping'
+  }
+)
+
 const transformRequest = (url) => {
   if (! /[?&]key=/.test(url)) url += '?key=' + token
   return {
@@ -34,4 +44,4 @@ const transformRequest = (url) => {
   }
 }
 
-export { greyscale, os_open, streetLayer }
+export { greyscale, os_open, streetLayer, aerial }
