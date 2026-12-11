@@ -48,6 +48,7 @@ const Configuration = {
             visibleByDefault: false,
             layerOptions: {
                 layers: 'emergency_planning:reception_centres',
+                key: {align: 'below'},
                 popup: { 
                     icon: 'fa fa-building',
                     body: {
