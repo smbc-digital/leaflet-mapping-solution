@@ -94,7 +94,7 @@ const Configuration = {
             },
         },
         {
-            key: 'Tall Residential Buildings (18m+) test ',
+            key: 'Tall Residential Buildings',
             group: 'Emergency Planning',
             url: 'wms',
             visibleByDefault: true,
@@ -103,10 +103,10 @@ const Configuration = {
                 popup: { 
                     icon: 'fa fa-building',
                     body: {
-                        'Name': 'building_name',
-                        'Postcode': 'postcode',
-                        'Height (m)': 'building_height_simple',
-                        'Residential Units': 'residential_units'
+                        'Address': 'address',
+                        'Floors': 'number_of_floors',
+                        'Height (m)': 'building_height_m',
+                        'Residential Addresses': 'addresscount_resi'
                     }
                 }
             },
