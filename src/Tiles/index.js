@@ -29,7 +29,8 @@ const streetLayer = Leaflet.mapboxGL({
 
 const aerial = Leaflet.tileLayer(
   //'http://scninthub-prd1.stockport.gov.uk/shedservice/api/v1/Leaflet/aerial/{z}/{y}/{x}',
-  'https://dtsprod.stockport.gov.uk/shedservice/api/v1/Leaflet/aerial/{z}/{y}/{x}',
+  //'https://dtsprod.stockport.gov.uk/shedservice/api/v1/Leaflet/aerial/{z}/{y}/{x}',
+  'https://int-cloudservices-origin.smbcdigital.net/form-builder-cloud-service/api/v1/Leaflet/aerial/{z}/{y}/{x}',
   {
     minZoom: 0,
     maxZoom: 20,
