@@ -244,6 +244,24 @@ const Configuration = {
                 }
             },
         },
+        {
+            key: 'OS Emergency Services Gazetteer',
+            group: 'Health & Emergency Services',
+            url: 'wms',
+            visibleByDefault: false,
+            layerOptions: {
+                layers: 'address:os_emergency_services_gazetteer',
+                key: {align: 'below'},
+                popup: { 
+                    icon: 'fa fa-building',
+                    body: {
+                        'Address': 'onelineaddress',
+                        'Classification': 'quaternary_os_classification',
+                        'UPRN':'uprn'
+                    }
+                }
+            },
+        },
 
         {
             key: 'Care Homes and Nursing Homes',
